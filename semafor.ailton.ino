@@ -1,4 +1,4 @@
-const int VERMELHO = 12;
+x  const int VERMELHO = 12;
 const int AMARELO = 11;
 const int VERDE = 10;
 const int PED_VERMELHO = 8;
